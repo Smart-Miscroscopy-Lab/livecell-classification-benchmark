@@ -1,6 +1,6 @@
 # livecell-classification-benchmark
 
-Controlled single-cell classification benchmark comparing CNN, Vision Transformer, and domain-specific self-supervised architectures (including PhaseDINO) on [LIVECell](https://sartorius-research.github.io/LIVECell/).
+Controlled single-cell classification benchmark comparing CNN, Vision Transformer, and self-supervised architectures on [LIVECell](https://sartorius-research.github.io/LIVECell/).
 
 
 ## Canonical Dataset Specification
